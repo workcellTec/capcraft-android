@@ -1,0 +1,147 @@
+# Gera o CapCraft em português a partir da última versão do projeto original.
+# Só publica uma Release quando a tradução estiver marcada como completa (arquivo ptbr/COMPLETO)
+# e houver chave de assinatura. Antes disso, o APK fica como artefato de teste.
+name: CapCraft PT-BR
+
+on:
+  schedule:
+    - cron: '17 9 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['ptbr/**', '.github/workflows/ptbr.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ptbr
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_INCREMENTAL: 0
+  GGML_NATIVE: "OFF"
+  NDK_VERSION: 29.0.14206865
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+jobs:
+  apk:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Última versão do original
+        id: v
+        run: |
+          tag="$(git ls-remote --tags --refs https://github.com/bearcraft-studios/capcraft-android 'v*' | sed 's#.*/##' | sed 's/-/~/' | sort -V | sed 's/~/-/' | tail -n 1)"
+          test -n "$tag"
+          name="ptbr-$tag-$(git rev-parse --short HEAD:ptbr)"
+          echo "tag=$tag" >>"$GITHUB_OUTPUT"
+          echo "name=$name" >>"$GITHUB_OUTPUT"
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && gh release view "$name" >/dev/null 2>&1; then
+            echo "skip=true" >>"$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v7
+        if: steps.v.outputs.skip != 'true'
+        with:
+          repository: bearcraft-studios/capcraft-android
+          ref: ${{ steps.v.outputs.tag }}
+          path: upstream
+
+      - name: Aplicar tradução
+        if: steps.v.outputs.skip != 'true'
+        run: python3 ptbr/apply.py upstream
+
+      - uses: actions/setup-java@v6
+        if: steps.v.outputs.skip != 'true'
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: System libraries
+        if: steps.v.outputs.skip != 'true'
+        run: sudo apt-get update && sudo apt-get install -y cmake libclang-dev
+
+      # the Rust release src/rust-toolchain.toml names, with the phone's standard library
+      - name: Install Rust
+        if: steps.v.outputs.skip != 'true'
+        working-directory: upstream/src
+        run: |
+          rustup toolchain install
+          rustup target add aarch64-linux-android
+
+      - name: Install cargo-ndk and the Android NDK
+        if: steps.v.outputs.skip != 'true'
+        run: |
+          cargo install cargo-ndk --version 4.1.2 --locked
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "ndk;$NDK_VERSION" >/dev/null
+          echo "ANDROID_NDK_HOME=$ANDROID_HOME/ndk/$NDK_VERSION" >>"$GITHUB_ENV"
+
+      # restored and saved as two steps, so the FFmpeg build is kept the moment it finishes,
+      # whatever happens to the Rust build after it
+      - name: FFmpeg for Android (cached)
+        if: steps.v.outputs.skip != 'true'
+        id: ffmpeg
+        uses: actions/cache/restore@v5
+        with:
+          path: upstream/src/vendor/ffmpeg/aarch64-linux-android
+          key: ffmpeg-aarch64-linux-android-${{ env.NDK_VERSION }}-${{ hashFiles('upstream/src/scripts/ffmpeg-mobile.sh') }}
+      - name: FFmpeg for Android
+        if: steps.v.outputs.skip != 'true' && steps.ffmpeg.outputs.cache-hit != 'true'
+        run: upstream/src/scripts/ffmpeg-mobile.sh aarch64-linux-android
+      - name: FFmpeg for Android (save)
+        if: steps.v.outputs.skip != 'true' && steps.ffmpeg.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v5
+        with:
+          path: upstream/src/vendor/ffmpeg/aarch64-linux-android
+          key: ${{ steps.ffmpeg.outputs.cache-primary-key }}
+
+      - name: sherpa-onnx for Android
+        if: steps.v.outputs.skip != 'true'
+        run: upstream/src/scripts/sherpa-mobile.sh aarch64-linux-android
+
+      - uses: Swatinem/rust-cache@v2
+        if: steps.v.outputs.skip != 'true'
+        with:
+          workspaces: upstream/src
+          key: release-android
+
+      - name: Compilar
+        if: steps.v.outputs.skip != 'true'
+        env:
+          KEYSTORE_BASE64: ${{ secrets.CAPCRAFT_KEYSTORE_BASE64 }}
+          SENHA: ${{ secrets.CAPCRAFT_KEYSTORE_PASSWORD }}
+          TAG: ${{ steps.v.outputs.tag }}
+        run: |
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            printf '%s' "$KEYSTORE_BASE64" | base64 -d >"$RUNNER_TEMP/release.p12"
+            export CAPCRAFT_KEYSTORE="$RUNNER_TEMP/release.p12" CAPCRAFT_KEYSTORE_PASSWORD="$SENHA"
+            export CAPCRAFT_KEY_ALIAS=capcraft CAPCRAFT_KEY_PASSWORD="$SENHA"
+          fi
+          cd upstream/src
+          eval "$(scripts/mobile-env.sh aarch64-linux-android)"
+          cd crates/capcraft-android/android
+          ./gradlew assembleRelease -Pcapcraft.abis=arm64-v8a "-Pcapcraft.version=${TAG#v}" --no-daemon
+          mkdir -p "$GITHUB_WORKSPACE/dist"
+          cp app/build/outputs/apk/release/app-release.apk "$GITHUB_WORKSPACE/dist/capcraft-ptbr-${TAG#v}.apk"
+          rm -f "$RUNNER_TEMP/release.p12"
+
+      - uses: actions/upload-artifact@v7
+        if: steps.v.outputs.skip != 'true'
+        with:
+          name: apk-ptbr
+          path: dist/*
+          if-no-files-found: error
+
+      - name: Publicar
+        if: steps.v.outputs.skip != 'true'
+        env:
+          TEM_CHAVE: ${{ secrets.CAPCRAFT_KEYSTORE_BASE64 != '' }}
+          NOME: ${{ steps.v.outputs.name }}
+        run: |
+          if [ -f ptbr/COMPLETO ] && [ "$TEM_CHAVE" = true ] && ! gh release view "$NOME" >/dev/null 2>&1; then
+            gh release create "$NOME" --title "$NOME" --notes "CapCraft em português" dist/*
+          fi

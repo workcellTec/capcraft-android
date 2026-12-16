@@ -1,0 +1,104 @@
+Layout	Layout
+Edit	Editar
+Add a clip first	Adicione um clipe primeiro
+Audio	Áudio
+Text	Texto
+Effects	Efeitos
+Overlay	Sobrepor
+Captions	Legendas
+Filters	Filtros
+Adjust	Ajustar
+Stickers	Figurinhas
+Transcript	Transcrição
+Aspect ratio	Proporção
+Background	Fundo
+Add text	Adicionar texto
+Delete	Excluir
+Deselect all	Desmarcar tudo
+Deselect all (${chosen.size})	Desmarcar tudo (${chosen.size})
+Extract	Extrair
+Sounds	Sons
+Sound FX	Efeitos sonoros
+Record	Gravar
+Text to audio	Texto em áudio
+Auto Captions	Legendas automáticas
+Draw	Desenhar
+Text template	Modelo de texto
+Auto lyrics	Letra automática
+Add overlay	Adicionar sobreposição
+Video effects	Efeitos de vídeo
+Body effects	Efeitos de corpo
+Image	Imagem
+Blur	Desfoque
+Enter captions	Digitar legendas
+Caption templates	Modelos de legenda
+Import captions	Importar legendas
+Export captions	Exportar legendas
+Normal	Normal
+Curve	Curva
+Rotate	Girar
+Mirror	Espelhar
+Advanced	Avançado
+Auto removal	Remoção automática
+Custom removal	Remoção manual
+Chroma key	Chroma key
+Change BG	Trocar fundo
+Split	Dividir
+Move the playhead inside the clip to split it	Posicione o cursor dentro do clipe para dividir
+Duplicate	Duplicar
+Graphs	Gráficos
+Layers	Camadas
+Animations	Animações
+Multi-select	Selecionar vários
+Basic	Básico
+Tracking	Rastreamento
+Style	Estilo
+Edit captions	Editar legendas
+Text to speech	Texto em fala
+Volume	Volume
+Splice	Unir
+Speed	Velocidade
+Beats	Batidas
+Crop	Cortar
+Replace	Substituir
+Maintrack	Faixa principal
+Retouch	Retoque
+Video quality	Qualidade do vídeo
+Remove BG	Remover fundo
+Relight	Iluminação
+Opacity	Opacidade
+Motion blur	Desfoque de movimento
+Transform	Transformar
+Layer	Camada
+Auto reframe	Reenquadrar automático
+Stabilize	Estabilizar
+Camera tracking	Rastreio de câmera
+Recover audio	Recuperar áudio
+Extract audio	Extrair áudio
+Isolate voice	Isolar voz
+Reduce noise	Reduzir ruído
+Noise reduction	Redução de ruído
+Audio effects	Efeitos de áudio
+Enhance voice	Melhorar voz
+Voice enhancement	Melhoria de voz
+Freeze	Congelar
+Reverse	Inverter
+Mask	Máscara
+Link	Vincular
+Unlink	Desvincular
+Fade	Esmaecer
+Lasting text	Texto contínuo
+The text now shows for the whole video	O texto agora aparece no vídeo inteiro
+Auto split	Divisão automática
+Object	Objeto
+Describe what you want to do	Descreva o que você quer fazer
+Done	Concluído
+Recommended	Recomendados
+Flip video horizontally	Espelhar o vídeo na horizontal
+Add auto captions	Adicionar legendas automáticas
+Reduce video noise	Reduzir ruído do vídeo
+Trending	Em alta
+Add $name	Adicionar $name
+Nothing by that name	Nada com esse nome
+Tools	Ferramentas
+More	Mais

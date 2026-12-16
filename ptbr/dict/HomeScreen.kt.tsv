@@ -1,0 +1,85 @@
+Cancel	Cancelar
+Collage	Colagem
+Close	Fechar
+Back	Voltar
+Delete	Excluir
+Deselect all	Desmarcar tudo
+Edit	Editar
+Record	Gravar
+Duplicate	Duplicar
+Retouch	Retoque
+Extract audio	Extrair áudio
+Reduce noise	Reduzir ruído
+Enhance voice	Melhorar voz
+Done	Concluído
+More	Mais
+Video	Vídeo
+Photo	Foto
+All	Todos
+Auto captions	Legendas automáticas
+Select	Selecionar
+Untitled	Sem título
+Auto enhance	Melhoria automática
+AutoCut	Corte automático
+Photo tools	Ferramentas de foto
+Shoot and record	Filmar e gravar
+Cover maker	Criar capa
+Remove background	Remover fundo
+Adjust speed	Ajustar velocidade
+Audio tools	Ferramentas de áudio
+Lay two to nine photos or videos out together.	Junte de duas a nove fotos ou vídeos.
+Smart lighting	Iluminação inteligente
+Brighten a dark photo in one tap.	Clareie uma foto escura com um toque.
+Frame capture	Capturar quadro
+Keep a still from a video as a photo.	Salve um quadro do vídeo como foto.
+Speak over a video as it plays.	Narre o vídeo enquanto ele passa.
+Quiet the hiss and hum behind a voice.	Reduza chiados e zumbidos atrás da voz.
+Make a voice clearer and closer.	Deixe a voz mais clara e próxima.
+Take a video's sound out as a clip of its own.	Separe o som do vídeo em um clipe próprio.
+There is no camera app to record with	Não há aplicativo de câmera para gravar
+Move	Mover
+Moved to the Trash	Movido para a lixeira
+Move this project to the Trash? It's kept there for 30 days.	Mover este projeto para a lixeira? Ele fica lá por 30 dias.
+Restored	Restaurado
+Delete this project for good? This can't be undone.	Excluir este projeto de vez? Não dá para desfazer.
+Search projects	Buscar projetos
+Ready when you are	Quando você quiser
+Make your next video	Crie seu próximo vídeo
+New video	Novo vídeo
+Edit photo	Editar foto
+All projects	Todos os projetos
+Projects	Projetos
+Local	Neste celular
+Trash	Lixeira
+Projects here are deleted for good after 30 days.	Os projetos aqui são excluídos de vez após 30 dias.
+The Trash is empty	A lixeira está vazia
+No projects found	Nenhum projeto encontrado
+No projects yet	Nenhum projeto ainda
+Create	Criar
+Select all	Selecionar tudo
+Delete ($count)	Excluir ($count)
+Me	Eu
+Settings	Configurações
+Clear cache	Limpar cache
+Licences	Licenças
+About CapCraft	Sobre o CapCraft
+Version	Versão
+Clear the cache? Previews and waveforms are made again when needed; projects are kept.	Limpar o cache? Prévias e ondas de áudio são recriadas quando preciso; os projetos são mantidos.
+Clear	Limpar
+Cleared ${size(freed)}	${size(freed)} liberados
+Version $version	Versão $version
+Source code	Código-fonte
+Engine third-party notices	Avisos de terceiros do motor
+Lucide icons	Ícones Lucide
+Material Symbols	Símbolos Material
+just now	agora mesmo
+${minutes}m ago	há ${minutes} min
+${minutes / 60}h ago	há ${minutes / 60} h
+${minutes / (60 * 24)}d ago	há ${minutes / (60 * 24)} d
+Restore	Restaurar
+Delete for good	Excluir de vez
+${size(p.sizeBytes)} · Updated ${ago(p.modifiedMs)}	${size(p.sizeBytes)} · Atualizado ${ago(p.modifiedMs)}
+Rename	Renomear
+Confirm	Confirmar
+="Move ${picked.size} project${if (picked.size == 1) "" else "s"} to the Trash? They're kept there for 30 days."	"Mover ${picked.size} projeto${if (picked.size == 1) "" else "s"} para a lixeira? Eles ficam lá por 30 dias."
+="$count project${if (count == 1) "" else "s"}"	"$count projeto${if (count == 1) "" else "s"}"
