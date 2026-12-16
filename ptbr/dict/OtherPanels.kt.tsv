@@ -1,0 +1,20 @@
+=private data class Anim(	private val PT = mapOf("Fade in" to "Surgir", "Zoom in" to "Aproximar", "Zoom out" to "Afastar", "Rise" to "Subir", "Pop" to "Estalo", "Slide right" to "Deslizar à direita", "Slide" to "Deslizar", "Slide left" to "Deslizar à esquerda", "Slide up" to "Deslizar para cima", "Slide down" to "Deslizar para baixo", "Swipe in" to "Entrada lateral", "Spin" to "Girar", "Spin in" to "Entrar girando", "Twist" to "Torcer", "Bounce in" to "Entrar quicando", "Bounce" to "Quicar", "Drop" to "Cair", "Spring" to "Mola", "Shake in" to "Entrar tremendo", "Shake" to "Tremer", "Rock in" to "Entrar balançando", "Fade up" to "Surgir subindo", "Grow" to "Crescer", "Shrink in" to "Entrar encolhendo", "Float in" to "Entrar flutuando", "Slide in corner" to "Entrar pelo canto", "Zoom spin" to "Zoom giratório", "Tumble" to "Cambalhota", "Swing in" to "Entrar em pêndulo", "Pop up" to "Saltar", "Wiggle in" to "Entrar rebolando", "Fade out" to "Sumir", "Sink" to "Afundar", "Pop out" to "Sair num estalo", "Swipe out" to "Saída lateral", "Spin out" to "Sair girando", "Twist out" to "Sair torcendo", "Bounce out" to "Sair quicando", "Fly up" to "Voar para cima", "Spring out" to "Sair como mola", "Shake out" to "Sair tremendo", "Rock out" to "Sair balançando", "Fade down" to "Sumir descendo", "Shrink" to "Encolher", "Grow out" to "Sair crescendo", "Float out" to "Sair flutuando", "Glide out" to "Sair planando", "Slide out corner" to "Sair pelo canto", "Zoom spin out" to "Saída com zoom giratório", "Tumble out" to "Sair em cambalhota", "Swing out" to "Sair em pêndulo", "Elastic out" to "Saída elástica", "Pop down" to "Sair saltando", "Wiggle out" to "Sair rebolando", "Drift" to "Deriva", "Float" to "Flutuar", "Pulse" to "Pulsar", "Heartbeat" to "Batimento", "Swing" to "Pêndulo", "Wobble" to "Bambolear", "Sway" to "Embalar", "Tilt" to "Inclinar", "Orbit" to "Orbitar", "Zoom pulse" to "Zoom pulsante", "Jump" to "Pular", "Blink" to "Piscar", "Breathe" to "Respirar", "Typewriter" to "Máquina de escrever", "Karaoke" to "Karaokê", "Glide" to "Planar", "Elastic" to "Elástico", "All" to "Todos", "Basic" to "Básico", "Motion" to "Movimento", "Words" to "Palavras", "In" to "Entrada", "Out" to "Saída", "Loop" to "Repetição", "Combo" to "Combinado"); private data class Anim(
+=a.name,	PT[a.name] ?: a.name,
+=it.name.contains(query.trim(), ignoreCase = true)	(PT[it.name] ?: it.name).contains(query.trim(), ignoreCase = true)
+=Tabs(categories, category)	Tabs(categories.map { PT[it] ?: it }, category)
+=Tabs(listOf("In", "Out", third),	Tabs(listOf("In", "Out", third).map { PT[it] ?: it },
+Search animations	Buscar animações
+Favorites	Favoritos
+Press and hold one to keep it here	Toque e segure uma para guardar aqui
+Added to favorites	Adicionada aos favoritos
+Removed from favorites	Removida dos favoritos
+Duration	Duração
+Applied to all	Aplicado a todos
+Apply to all	Aplicar a todos
+Tap the preview to pick a colour	Toque na prévia para escolher uma cor
+The microphone is not available.	O microfone não está disponível.
+Teleprompter	Teleprompter
+Voice changer	Mudar voz
+Tap to record	Toque para gravar
+Type what you will say; it scrolls over the picture while you record.	Digite o que vai falar; o texto rola sobre a imagem enquanto você grava.
+None	Nenhum
