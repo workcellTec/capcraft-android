@@ -1,0 +1,13 @@
+Graphs	Gráficos
+Custom	Personalizado
+Linear	Linear
+Ease in	Suave no início
+Ease out	Suave no fim
+Ease in-out	Suave nos dois
+Rush	Disparada
+Glide	Planar
+Overshoot	Passar do ponto
+Wind-up	Impulso
+Elastic	Elástico
+Add two keyframes, then put the playhead between them to shape how the clip moves from one to the next.	Adicione dois keyframes e posicione o cursor entre eles para ajustar como o clipe vai de um ao outro.
+Shapes the stretch from the keyframe before the playhead to the one after it.	Ajusta o trecho entre o keyframe antes do cursor e o seguinte.

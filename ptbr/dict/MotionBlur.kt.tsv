@@ -1,0 +1,13 @@
+Cancel	Cancelar
+Reset	Redefinir
+Blur	Desfoque
+Motion blur	Desfoque de movimento
+Backward	Recuar
+Forward	Avançar
+Both	Ambos
+Once	Uma vez
+Twice	Duas vezes
+Blend	Mistura
+Direction	Direção
+Times	Vezes
+Blurring… ${(p * 100).roundToInt()}%	Desfocando… ${(p * 100).roundToInt()}%

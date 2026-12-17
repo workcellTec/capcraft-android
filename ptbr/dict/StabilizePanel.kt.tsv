@@ -1,0 +1,7 @@
+Cancel	Cancelar
+Stabilize	Estabilizar
+Recommended	Recomendado
+None	Nenhum
+Minimal cropping	Corte mínimo
+Most stable	Mais estável
+Steadying… ${(p * 100).roundToInt()}%	Estabilizando… ${(p * 100).roundToInt()}%

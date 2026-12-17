@@ -1,0 +1,13 @@
+Tracking	Rastreamento
+Camera tracking	Rastreio de câmera
+Zoom	Zoom
+Stop	Parar
+Custom	Personalizado
+Tracking added	Rastreamento adicionado
+Drag the ring onto what the clip should follow, then start.	Arraste o círculo até o que o clipe deve seguir e toque em iniciar.
+Following… ${(running * 100).toInt()}%	Seguindo… ${(running * 100).toInt()}%
+Start	Iniciar
+Camera tracking added	Rastreio de câmera adicionado
+Select tracking subject	Escolha o que rastrear
+Track	Rastrear
+Stop  ${(running * 100).toInt()}%	Parar  ${(running * 100).toInt()}%

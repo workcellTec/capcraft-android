@@ -1,0 +1,7 @@
+Layer	Camada
+To front	Para frente
+To back	Para trás
+Nothing else of its kind to stack against	Não há outro item do mesmo tipo para sobrepor
+Layer ${place + 1} of $count, counted from the back	Camada ${place + 1} de $count, contando do fundo
+Backward	Recuar
+Forward	Avançar
