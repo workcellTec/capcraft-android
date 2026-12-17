@@ -19,3 +19,4 @@ Remove flickers is for videos	Remover cintilação é só para vídeos
 Could not remove flickers	Não foi possível remover a cintilação
 Smoothing the motion… ${((smoothing ?: 0f) * 100).roundToInt()}%	Suavizando o movimento… ${((smoothing ?: 0f) * 100).roundToInt()}%
 Removing flickers… ${((evening ?: 0f) * 100).roundToInt()}%	Removendo cintilação… ${((evening ?: 0f) * 100).roundToInt()}%
+=vm.message = e.message ?:	vm.message = e.message?.let { traduzErro(it) } ?:

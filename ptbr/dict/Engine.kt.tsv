@@ -1,1 +1,2 @@
 Something went wrong.	Algo deu errado.
+=val Throwable.userMessage: String	val Throwable.userMessage: String get() = io.github.artcraftandroid.capcraft.ui.editor.panels.traduzErro(mensagemOriginal); private val Throwable.mensagemOriginal: String

@@ -36,6 +36,19 @@ for tsv in sorted((here / 'dict').glob('*.tsv')):
         total += hits
     files[0].write_text('\n'.join(lines), encoding='utf-8')
 
+# busca sem acento em todas as listas
+BUSCA = re.compile(r'(\(PT\[it\.name\] \?: it\.name\)|\b(?:it|p)\.(?:name|label|first|word|family))\.contains\(((?:[^(),]|\(\))+), ignoreCase = true\)')
+buscas = 0
+for kt in src.rglob('*.kt'):
+    linhas = kt.read_text(encoding='utf-8').split('\n')
+    for i, linha in enumerate(linhas):
+        if '"clone"' not in linha:
+            linhas[i], n = BUSCA.subn(r'io.github.artcraftandroid.capcraft.ui.editor.panels.acha(\1, \2)', linha)
+            buscas += n
+    kt.write_text('\n'.join(linhas), encoding='utf-8')
+if buscas < 10:
+    errors.append(f'busca sem acento: só {buscas} pontos encontrados')
+
 # arquivos novos, só nossos
 destino = src / 'io/github/artcraftandroid/capcraft/ui/editor/panels'
 for extra in (here / 'extra').glob('*.kt'):

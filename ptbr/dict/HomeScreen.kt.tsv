@@ -83,3 +83,6 @@ Rename	Renomear
 Confirm	Confirmar
 ="Move ${picked.size} project${if (picked.size == 1) "" else "s"} to the Trash? They're kept there for 30 days."	"Mover ${picked.size} projeto${if (picked.size == 1) "" else "s"} para a lixeira? Eles ficam lá por 30 dias."
 ="$count project${if (count == 1) "" else "s"}"	"$count projeto${if (count == 1) "" else "s"}"
+A free video editor that keeps your work on your phone. Built on Concat's engine; free 	Um editor de vídeo gratuito que mantém seu trabalho no celular. Feito sobre o motor Concat; 
+software under the GNU Affero General Public License, version 3 or later.	software livre sob a licença GNU Affero GPL, versão 3 ou posterior.
+Not affiliated with or endorsed by ByteDance or CapCut.	Sem vínculo com a ByteDance ou o CapCut.

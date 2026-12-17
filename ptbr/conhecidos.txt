@@ -1,0 +1,1735 @@
+ (ES)
+ (FR)
+ (HI)
+ (IT)
+ (JP)
+ (PT)
+ (UK)
+ (US)
+ (ZH)
+ else 
+ label badge 
+ · %.0f MB download
+#007aff
+#00b4ff
+#00bfa5
+#00e5ff
+#2563eb
+#2979ff
+#304ffe
+#30b0ff
+#39ff14
+#3d5afe
+#5ac8fa
+#5ad8ff
+#6200ea
+#64ffda
+#69f0ae
+#6be3a8
+#6ee7f9
+#76ff03
+#7b1fa2
+#7c4dff
+#7fd8ff
+#80deea
+#8e9eab
+#9be7ff
+#a6ff00
+#b2ff59
+#b388ff
+#bfe8ff
+#e1bee7
+#eeff41
+#ef476f
+#ff1744
+#ff2d55
+#ff2f92
+#ff2fb9
+#ff3b30
+#ff3d00
+#ff4081
+#ff4d6d
+#ff4e8a
+#ff5252
+#ff5acd
+#ff6a00
+#ff6ec7
+#ff80ab
+#ff8fab
+#ff8fc8
+#ff8fcf
+#ff9100
+#ff9f0a
+#ffab00
+#ffb347
+#ffc107
+#ffcc00
+#ffd166
+#ffd400
+#ffd600
+#ffd60a
+#ffd740
+#ffd84a
+#ffe0b2
+#ffe259
+#ffe600
+#ffeb3b
+#ffee58
+#fff3b0
+#ffffff
+$count project${if (count == 1) 
+$curve.$n.x
+$curve.$n.y
+$id|$revision|$at
+$it
+$label · ${mb(m.sizeBytes)}${if (m.downloaded) 
+$name off
+$name on
+$name$accent
+$stem ($i)
+$stem ($i).$ext
+$tab:${a.name}
+$wheel.m
+$wheel.x
+$wheel.y
+$words doodle
+$word|$family
+${(fraction * 100).toInt()}%
+${(it * 100).roundToInt()}%
+${(progress * 100).roundToInt()}%
+${(running.second * 100).roundToInt()}%
+${MediaStore.Audio.Media.DATE_ADDED} DESC
+${MediaStore.Audio.Media.DURATION} > 0
+${MediaStore.Files.FileColumns.MEDIA_TYPE}=? OR ${MediaStore.Files.FileColumns.MEDIA_TYPE}=?
+${MediaStore.MediaColumns.DATE_ADDED} DESC
+${a.count}
+${abs(k)}°
+${band}_hue
+${band}_light
+${band}_sat
+${c.id}:${-1 - SMART.indexOf(tool)}
+${device}|${it.uri}
+${feather.roundToInt()}
+${frames}f
+${fx.name}.wav
+${it.roundToInt()}
+${it.toInt()}
+${it.toInt()}°
+${it}p
+${key}_$part
+${l.startUs}-${l.text}
+${mb.roundToInt()}
+${minutes / (60 * 24)}d ago
+${minutes / 60}h ago
+${minutes}m ago
+${p.first}  ${(p.second * 100).roundToInt()}%
+${p.first}… ${(p.second * 100).roundToInt()}%
+${place + 1}
+${running.first} ${(running.second * 100).toInt()}%
+${short}P
+${shown.roundToInt()}$unit
+${size(p.sizeBytes)} · Updated ${ago(p.modifiedMs)}
+${sliderToVolume(it).roundToInt()}
+${straighten.roundToInt()}°
+${target?.id}:$which
+${v.roundToInt()}
+%.0f MB
+%.0fGB
+%.0fKB
+%.0fMB
+%.1fs
+%.1fs → %.1fs
+%.1fx
+') == t.family && style.optString(
+.cube
+.files
+.gif
+.jpg
+.mp4
+.part.
+.srt
+/CapCraft
+A clearer, sharper picture, made on this phone. A photo takes a moment; a video goes frame by frame and takes a while.
+A free video editor that keeps your work on your phone. Built on Concat's engine; free 
+A looping picture without sound
+A photo of your own
+ABC123
+ABCDE
+AFTER
+ART
+Aa
+About CapCraft
+Abril Fatface
+Add
+Add $name
+Add ${fx.name}
+Add (${chosen.size})
+Add a clip first
+Add a video first
+Add audio
+Add auto captions
+Add beat
+Add from album
+Add keyframe
+Add media first
+Add media to start editing
+Add overlay
+Add text
+Add two keyframes, then put the playhead between them to shape how the clip moves from one to the next.
+Added to favorites
+Adjust
+Adjust a clip, then tap Save preset in Adjust to keep the look here.
+Adjust something first
+Adjust speed
+Advanced
+After
+Again
+Albums
+All
+All projects
+All sound
+All videos
+Allow access to the music on this phone to list it here.
+Ambient
+And at dusk, everyone comes back to the water.
+Angle
+Animations
+Anton
+Applied to all
+Apply to all
+Apply to all captions
+Archivo Black
+Arrange layers
+Arrow
+Aspect ratio
+Atomic Age
+Audio
+Audio effects
+Audio tools
+Aura
+Auto
+Auto (fast)
+Auto Captions
+Auto adjust
+Auto captions
+Auto detect
+Auto detect (fast)
+Auto enhance
+Auto lyrics
+Auto reframe
+Auto removal
+Auto split
+Auto-generate
+AutoCut
+BEFORE
+BIG NEWS
+BREAKING
+Back
+Background
+Background restored
+Backward
+Bangers
+Basic
+Batch edit
+Beats
+Bebas Neue
+Beep
+Before
+Bells
+Birds
+Bitrate (Mbps)
+Black Ops One
+Blacks
+Blend
+Blink
+Blue hour
+Blur
+Blur background
+Blurring… ${(p * 100).roundToInt()}%
+Body effects
+Boing
+Bold
+Bold italic
+Bonk
+Bookmark
+Boom
+Booms
+Both
+Bounce
+Bounce in
+Bounce out
+Boxed
+Breathe
+Brighten
+Brighten a dark photo in one tap.
+Brightness
+Brilliance
+Brings the other clips' sound to this clip's loudness.
+Brush
+Bubble
+Bubblegum
+Bubbles
+Bullet
+Bungee Hairline
+Burn
+By noon the market is full of voices.\n
+Camera flash
+Camera tracking
+Camera tracking added
+Cancel
+Candle
+Candy
+CapCraft
+CapCraft can see only the photos and videos you chose
+CapCraft_
+Caption templates
+Captions
+Captions added
+Captions saved
+Cartoon
+Case
+Caveat Brush
+Chalk
+Change BG
+Change audio pitch
+Chapter 1
+Character
+Cheers
+Chime
+Choose 2 to 9
+Choose a .cube file
+Choose a clip to put the preset on
+Choose a file instead
+Choose a shape first
+Choose a video or photo first
+Choose another picture
+Chroma key
+Chrome
+Circle
+Clarity
+Classic
+Clean
+Clean up edge
+Clear
+Clear cache
+Clear current captions
+Clear the cache? Previews and waveforms are made again when needed; projects are kept.
+Cleared ${size(freed)}
+Click
+Clip audio muted
+Clip audio on
+Clips that use it go back to their own colours.
+Close
+Club
+Coin
+Collage
+Color
+Color burn
+Color correction
+Color picker
+Color wheel
+Colour pop
+Combo
+Comic
+Coming soon
+Confirm
+Contrast
+Cork pop
+Could not add that picture
+Could not keep the drawing
+Could not make that sound
+Could not read the file.
+Could not read the photo
+Could not read the picture
+Could not read the sound
+Could not remove flickers
+Could not smooth the motion
+Could not write the file.
+Cover
+Cover maker
+Cover saved
+Creak
+Create
+Creative
+Crickets
+Crop
+Curve
+Curves
+Custom
+Custom removal
+Customize
+Cut this line
+Cutout
+DAY 1
+DEPRECATION
+DM Serif Display
+Darken
+Dashed
+Day One
+Default
+Delete
+Delete $name
+Delete ($count)
+Delete (${picked.size})
+Delete beat
+Delete for good
+Delete this project for good? This can't be undone.
+Describe what you want to do
+Deselect all
+Deselect all (${chosen.size})
+Device
+Difference
+Ding
+Direction
+Dissolve
+Distance
+Dodge
+Done
+Doodles
+Doorbell
+Dotted
+Double
+Download (${mb(m.sizeBytes)})
+Download and generate (${mb(m.sizeBytes)})
+Download and transcribe (%.0f MB)
+Downloading
+Downloading the brush model
+Downloading the model
+Downloading the voice
+Downloading the voice model
+Drag the ring onto what the clip should follow, then start.
+Drag to select color
+Draw
+Dream
+Drift
+Drone
+Drop
+Drop Shadow
+Drum roll
+Duplicate
+Duration
+Duration:  %.1fs
+Ease in
+Ease in-out
+Ease out
+Edit
+Edit captions
+Edit photo
+Effects
+Elastic
+Elastic out
+Elements follow the main track
+Elements stay where they are
+Emilys Candy
+Engine third-party notices
+English
+Enhance quality
+Enhance voice
+Enhancing
+Enter captions
+Enter text
+Episode 2
+Eraser
+Error
+Estimated file size: %s MB
+Exception
+Exclusion
+Exit full screen
+Expand
+Export
+Export captions
+Export failed
+Exporting video
+Exports
+Extra sharp on big screens
+Extract
+Extract audio
+Extract audio from video
+Extracted
+Extracted audio
+FOLLOW
+FREE
+Facial
+Fade
+Fade down
+Fade in
+Fade out
+Fade up
+Fall
+Favorites
+Feather
+Feather edge
+Fill
+Filter
+Filters
+Find a tool
+Finding the person
+Finding the subject
+Fire
+Flash in
+Flash out
+Flip video horizontally
+Float
+Float in
+Float out
+Fly up
+Following… ${(running * 100).toInt()}%
+Fonts
+Food
+Forward
+Frame capture
+Frame rate
+Freeze
+Frijole
+Full screen
+Fun
+Fun fact
+GAME OVER
+GIF
+GNU Affero General Public License
+Game
+Generate
+Generate from
+Generating
+Germania One
+Ghost
+Glide
+Glide out
+Glitch
+Glow
+Glow lines
+Gold
+Golden hour
+Good for most sharing
+Gradient
+Grain
+Graphs
+Grow
+Grow out
+HOME
+HOT
+HSL
+Halo
+Hammersmith One
+Hands
+Hanken Grotesk
+Happy birthday
+Hard
+Heart
+Heartbeat
+Hearts
+Height
+Hero
+Hi there
+Hi!
+Highlights
+Honk
+Horizontal
+Hue
+Ice
+Image
+Impact
+Import
+Import a .cube look
+Import captions
+Imported
+Importing
+In
+Ink
+Intense
+Intensity
+Inter
+Invert
+Isolate voice
+Isolating the voice
+Jump
+Jump cut
+Karaoke
+Kawaii
+Keep a still from a video as a photo.
+Keeps the voice and takes out music and noise behind it.
+Keyboard
+Kosugi Maru
+LICENSE-lucide.txt
+LICENSE-material-symbols.txt
+LICENSE.txt
+LIKE
+LIVE
+LOL
+Labels
+Laser
+Lasting text
+Lava
+Lay two to nine photos or videos out together.
+Layer
+Layer ${place + 1} of $count, counted from the back
+Layers
+Layout
+Level up
+Licences
+Light
+Lighten
+Lighting fixed
+Lightness
+Lime
+Lime & violet
+Line
+Linear
+Link
+Linked to this clip
+Listening
+Listening…
+Loading
+Loading the voice
+Lobster
+Local
+Londrina Solid
+Loop
+Loudness adjustment
+Love
+Lucide icons
+MMdd
+MMddyyyyHHmm
+Made on this phone; nothing is uploaded.
+Main video
+Maintrack
+Make a voice clearer and closer.
+Make captions first - with Auto captions, Enter captions or a caption file - then give them all a look here.
+Make your next video
+Making your video
+Manage
+Marker
+Mask
+Material Symbols
+Me
+Midtones
+Minimal cropping
+Mint
+Mirror
+Mission
+Montage
+Montserrat
+Moonlight
+More
+More pictures, smoother motion
+Morning light over the harbour.\n
+Morning sun
+Most stable
+Motion
+Motion blur
+Move
+Move ${picked.size} project${if (picked.size == 1) 
+Move the playhead inside the clip to split it
+Move this project to the Trash? It's kept there for 30 days.
+Moved to the Trash
+Multi-select
+Mute\nclip
+Mystery Quest
+NEW
+NIGHT OUT
+NO!
+NOTICE.md
+Nature
+Neon Blue
+Neon Green
+Neon Pink
+Neon duo
+Neon outline
+New post
+New project
+New video
+Next
+Night
+No beats found
+No music on this phone
+No photos
+No projects found
+No projects yet
+No speech was found
+No stickers found
+No videos
+Noise reduction
+None
+Normal
+Not affiliated with or endorsed by ByteDance or CapCut.
+Nothing by that name
+Nothing else of its kind to stack against
+Nothing on screen here to arrange
+Notify
+OFF
+OMG
+ON
+Object
+Ocean
+Oh no!
+Once
+Opacity
+Open
+Optical flow
+Optical flow is for videos
+Orbit
+Original
+Other
+Out
+Outline
+Overcast
+Overlay
+Overshoot
+Pacifico
+Party
+Pattern
+Pause
+Pen
+Permanent Marker
+Phone buzz
+Photo
+Photo tools
+Photos
+Pick a colour
+Pink
+Pixelify Sans
+Play
+Plot twist
+Pop
+Pop down
+Pop out
+Pop up
+Pops
+Position
+Power up
+Preset $it
+Presets
+Press and hold one to keep it here
+Prism
+Pro tip
+Projects
+Projects here are deleted for good after 30 days.
+Pulse
+Quiet the hiss and hum behind a voice.
+RETRO
+RIFF
+Rain
+Rainbow
+Range
+Ratio
+Read by: Text to speech$size
+Reading aloud
+Reading the picture…
+Reading the sound
+Reading the stroke
+Ready when you are
+Ready?
+Recents
+Recipe
+Recognizing
+Recommended
+Record
+Recording ${clock(vm.playhead - startedAt)} · tap to stop
+Recover audio
+Rectangle
+Redo
+Redo: 
+Reduce image noise
+Reduce noise
+Reduce video noise
+Reframe
+Reframed
+Relight
+Remove
+Remove BG
+Remove background
+Remove flickers
+Remove flickers is for videos
+Remove keyframe
+Remove pauses
+Remove “${look.name}”?
+Removed from favorites
+Removing flickers… ${((evening ?: 0f) * 100).roundToInt()}%
+Removing the background
+Rename
+Replace
+Replace current captions
+Reset
+Resize
+Resolution
+Restore
+Restored
+Retouch
+Retro
+Reverse
+Reverse swoosh
+Reversing
+Rewind
+Rise
+Riser
+Road trip
+Rock in
+Rock out
+Rotate
+Round
+Rubik Scribble
+Runs on this phone. The model is downloaded once.
+Rush
+SALE
+STEP 1
+SUBSCRIBE
+SUMMER
+Saturation
+Save
+Save preset
+Saved as $saved
+Saved to Pictures
+Saved to your device
+Scan
+Scary
+Script
+Search animations
+Search audio effects
+Search effects
+Search filters
+Search fonts
+Search projects
+Search sound effects
+Search stickers
+Search templates
+Search transitions
+Search your sounds
+Secular One
+Select
+Select all
+Select tracking subject
+Separating the voice
+Serif
+Settings
+Shadow
+Shadows
+Shadows Into Light Two
+Shake
+Shake in
+Shake out
+Shape
+Shapes
+Shapes the stretch from the keyframe before the playhead to the one after it.
+Share
+Sharp on any phone
+Sharpen
+Shoot and record
+Shrink
+Shrink in
+Shutdown
+Shutter
+Sink
+Size
+Slide
+Slide down
+Slide in corner
+Slide left
+Slide out corner
+Slide right
+Slide up
+Slide whistle
+Slow the clip down first
+Small file for quick sharing
+Smaller files load faster
+Smart
+Smart brush
+Smart eraser
+Smart lighting
+Smileys
+Smooth
+Smoothing the motion… ${((smoothing ?: 0f) * 100).roundToInt()}%
+Snap
+Soft
+Soft light
+Something went wrong.
+Sound FX
+Sounds
+Sounds you bookmark show here.
+Source code
+Space Grotesk
+Spacing
+Sparkle
+Speak over a video as it plays.
+Speech added
+Speed
+Spin
+Spin in
+Spin out
+Splice
+Split
+Spoken language
+Spooky
+Spotlight
+Spring
+Spring out
+Squeak
+Staatliches
+Stabilize
+Stabilize is for videos
+Stars
+Start
+Starting
+Steady, everyday motion
+Steadying… ${(p * 100).roundToInt()}%
+Sticker
+Stickers
+Stinger
+Stop
+Stop  ${(running * 100).toInt()}%
+Stop on the frame you want, then Export
+Stroke
+Studio
+Style
+Styles
+Subscribe
+Success
+Suggested for this video: $suggested
+Sunday
+Sunset
+Sunset duo
+Super resolution
+Sway
+Sweet
+Swing
+Swing in
+Swing out
+Swipe in
+Swipe out
+Swish
+Swoosh down
+Swooshes
+THE END
+THIRD_PARTY_NOTICES.md
+TMPDIR
+TOP 10
+TOP 5
+TRENDING
+TT
+Take a video's sound out as a clip of its own.
+Takes the hum and hiss out from behind the sound.
+Tap the cross to stop
+Tap the picture to take a colour from it
+Tap the preview to pick a colour
+Tap to record
+Tape stop
+Teal & orange
+Tech
+Teleprompter
+Temp
+Templates
+Text
+Text and stickers
+Text template
+Text to audio
+Text to speech
+Thank you
+That file is too big to be captions.
+The Trash is empty
+The boats head out before the town wakes.\n
+The editor could not start: $message
+The finest detail, the biggest file
+The microphone is not available.
+The photo could not be saved.
+The photo is already well lit
+The picture already looks balanced
+The picture under the playhead, saved as a photo
+The text now shows for the whole video
+There is no camera app to record with
+Thickness
+Things
+This clip has no sound.
+This effect has nothing to set
+Thud
+Thunder
+Tick tock
+Tilt
+Times
+To back
+To front
+Tools
+Toxic
+Track
+Tracking
+Tracking added
+Transcribe
+Transcript
+Transform
+Transitions
+Trash
+Travel
+Travel diary
+Trending
+Trippy
+Try again
+Try an example
+Tt
+Tumble
+Tumble out
+Turn what is said into text, then cut the video by deleting its lines.
+Twice
+Twist
+Twist out
+Type or paste a script. Each line becomes a caption of its own.
+Type the words first, then choose how they come and go.
+Type the words first, then give them an effect.
+Type the words first, then give them this.
+Type the words to be read aloud
+Type what you will say; it scrolls over the picture while you record.
+Typewriter
+UNCHECKED_CAST
+UNUSED_EXPRESSION
+UNUSED_VARIABLE
+Unboxing
+Undo
+Undo the last stroke
+Undo: 
+Unlink
+Unlinked from this clip
+Unmute\nclip
+Unpacking
+Untitled
+Use
+VIBES
+Version
+Version $version
+Very smooth motion
+Video
+Video effects
+Video frame
+Video quality
+Videos
+Vignette
+Violet
+Voice
+Voice changer
+Voice characters
+Voice enhancement
+Voice filters
+Voice model
+Voiceover
+Volume
+WAVE
+WORKOUT
+WOW
+WOW!
+Warm glow
+Water drop
+Weekend
+Whip
+Whites
+Whoosh
+Width
+Wiggle in
+Wiggle out
+Wind
+Wind-up
+Window
+Wipe
+Wobble
+Words
+X axis
+Y axis
+YES!
+Yellow
+You can leave CapCraft while the video saves
+Your audio
+Your video is ready - change anything you like
+Zap
+Zen Tokyo Zoo
+Zoom
+Zoom in
+Zoom out
+Zoom pulse
+Zoom spin
+Zoom spin out
+[^A-Za-z0-9._ -]
+\"detachedFrom\":\"${clip.id}\"
+^$day-(\\d+)$
+_plus
+add
+addCutoutStroke
+addoverlay
+addtext
+adjust
+adjust-${knob.key}
+adjust-curve
+adjust-hsl-$key-$part
+adjust-smart
+adjust-wheel-$wheel
+adjust-wheel-$wheel-m
+adjustlayer
+advanced
+alarm clock time
+align
+amazing
+amount
+angle
+angry mad
+anim
+animation
+application/font-sfnt
+application/octet-stream
+application/vnd.ms-opentype
+application/x-font-otf
+application/x-font-ttf
+application/x-subrip
+arrow
+arrow curved loop
+arrow down point
+arrow pointer
+arrow right point
+arrow up point
+artist
+at
+audio
+audio/*
+audiotools
+aura
+auto
+autocaptions
+autocut
+autolyrics
+autoreframe
+autoremove
+autosplit
+avocado
+background
+backgroundOutline
+backgroundPaddingX
+backgroundPaddingY
+backgroundRadius
+backgroundShape
+backpack
+balloon
+banner
+base
+base.en
+basic
+basic-rotate
+basic-x
+basic-y
+basic-zoom
+batch
+batch-edit
+beach
+beats
+bell notify
+bend
+bgblur
+bgcolor
+bgimage
+bike cycle
+birthday cake
+black heart
+blacks
+blend
+blend-opacity
+blossom flower
+blue
+blue heart
+blur
+bodyeffects
+boom collision
+bottom
+brighten
+brightness
+brilliance
+broken heart
+brush
+bubble tea
+bubbles
+burger
+burn
+burst
+burst boom pow
+butterfly
+cache
+call me
+camera
+camera photo flash
+cameratracking
+camping tent
+capcraft-favorites
+capcraft-presets
+capcraft-settings
+capcraft-sounds
+capcraft.adjust-plus
+capcraft.clean-picture
+capcraft.confetti
+capcraft.disco-lights
+capcraft.fade-white
+capcraft.feather-edge
+capcraft.light-leak
+capcraft.relight
+capcraft.retouch
+capcraft.straighten
+capcraft.text-curve
+capcraft.text-glow
+capcraft.text-outline
+capcraft.text-shadow
+capcraft.twinkle
+capcraft.word-reveal
+capcraftAnimations
+capcraftBeats
+capcraftBlurred
+capcraftBody
+capcraftCaptions
+capcraftCollage
+capcraftDeflickered
+capcraftIsolated
+capcraftLinkage
+capcraftQuality
+capcraftSmoothed
+capcraftStabilized
+capcraft_android
+captions
+captiontemplates
+capture-${System.currentTimeMillis()}.mp4
+captures
+car drive
+cat kitty
+center
+chalk
+changebg
+check done yes
+cheers toast
+chroma
+chroma-$key
+chroma-feather
+circle
+circle ellipse oval round
+clap applause
+clarity
+clearClipKeys
+clip:${row}:${selected.kind}
+clipId
+clock
+clone
+cloud
+clover luck
+coffee
+collage
+color
+colorBurn
+colorDodge
+combo
+comic
+commands
+concat.adjust
+concat.blur-dissolve
+concat.chroma-key
+concat.denoise
+concat.dissolve
+concat.enhance-voice
+concat.loudness
+concat.mask
+concat.push
+concat.sharpen
+concat.slide
+concat.zoom-transition
+confetti
+content
+contrast
+cookie
+cool sunglasses
+cover
+cover-time.txt
+cover.jpg
+cover.jpg.tmp
+crop
+cross no
+cross no wrong
+crown king queen
+cry sad
+cube
+curve
+curve-edit
+customremove
+cutout
+cyan
+d-addoverlay
+d-addtext
+d-audiomake
+d-look
+d-multi
+d-record
+d-shape
+d-sound
+d-stickermore
+d-stickers
+d-textmore
+d-texttools
+d-time
+darken
+dashed
+data
+delete
+deselect
+diamond
+diamond rhombus
+difference
+direction
+disco ball dance
+discount
+dissolve
+distance
+dizzy stars
+dock
+dog puppy
+donut
+dots confetti
+dotted
+download
+draw
+drawing-${System.currentTimeMillis()}.png
+dream
+drink cocktail
+duplicate
+duration
+ease
+edit
+edit failed
+editcaptions
+effect
+effect-${knob.key}
+effect-reset
+effects
+enhance
+enhance-
+enhanced
+enhancequality
+enhancevoice
+entercaptions
+eraser
+exclamation
+exclamation mark
+exclusion
+export
+exportcaptions
+exports
+extract
+extracted
+eye roll
+eyes look
+fade
+fadeIn
+fadeOut
+fadein
+fadeout
+favourites
+fav|${it.uri}
+feather
+figure-$it
+fill
+film clapper movie
+filter
+filterlayer
+filters
+fingers crossed luck
+finish
+fire
+fire hot lit
+flag
+flicker
+flipH
+flow
+flower
+fmt 
+follow channel
+font
+font/otf
+font/sfnt
+font/ttf
+fontFamily
+fontSize
+fontWeight
+framecapture
+freeze
+fries
+funny
+gain
+game controller
+gamma
+gem diamond
+gift present
+glitch
+globe world
+glow
+gold medal first
+gradient
+grain
+graphs
+green
+green heart
+grimace awkward
+grin smile happy
+group:${level.id}
+halo angel
+hands raised yay
+hardLight
+hd
+headphones music
+heart
+heart eyes love
+heart hands love
+heart love
+hearts
+hearts love
+height
+hello
+hexagon
+highlights
+hsl
+https://
+https://github.com/artcraft-android/capcraft-android
+hue
+hug
+hundred perfect
+ice cream
+id
+idea bulb
+ids
+image
+image/gif
+image/jpeg
+importcaptions
+imported.txt
+in
+inOut
+invert
+iris
+island
+isolate
+italic
+just now
+karaoke
+key
+keys
+kind
+kokoro
+kokoro-int8
+label-
+laptop computer
+lasting
+laugh tears funny
+layer
+layout
+leaf autumn
+left
+level
+licences/$file
+lift
+light
+light-leak
+lighten
+lighting
+lightning
+lightning bolt flash
+line
+line rule stroke
+lineHeight
+linearBurn
+lines
+linkage
+list
+load
+looks
+loop
+luggage suitcase
+luma
+magenta
+map
+marker
+mask
+mask-
+mask-$key
+mask-height
+mask-rotation
+mask-width
+mask-x
+mask-y
+media
+microphone sing
+mind blown
+mirror
+money bag
+monkey no see
+mood
+moon night
+mosaic blur hide pixel
+motionblur
+mountain
+move
+multi
+multiply
+multiselect
+muscle strong
+music note
+music notes song
+muted
+name
+neon
+new
+noise
+none
+normal
+object
+offsetX
+offsetY
+ok perfect
+on
+op
+opacity
+orange
+orange heart
+out
+outline
+oval
+overlay
+palm tree
+params
+party celebrate
+party popper celebrate
+patch
+path
+peace victory
+pen
+phone mobile
+photo
+photo.txt
+phototools
+pin place location
+pizza
+plane flight
+please thanks pray
+point down
+point left
+point right
+point up
+points
+pop
+popcorn
+preservePitch
+preview %.1f fps at %dx%d, %d frames skipped
+preview-transform
+projects
+property
+purple
+purple heart
+push
+pushpin
+p|$path|$atUs|$width
+quality-noise
+quality-sharpen
+quality-strength
+question
+question mark
+rainbow
+range
+ratio
+rays shine burst
+read
+reattachAudio
+record
+recover
+rectangle square box
+red
+red dot record
+red heart love
+relight
+relight-strength
+removebg
+replace
+retouch
+retouch-$key
+reverse
+reverse-
+right
+ring circle mark
+rocket launch
+rolling laugh
+root
+rose flower
+rotate
+rotation
+round
+rw
+sailboat
+sat
+saturation
+scale
+scream shock
+screen
+scribble
+scrub %d frames, %.1f fps, %.1f ms a frame at %dx%d
+seconds
+setClipKey
+setClipSpeed
+setClipSpeedCurve
+setClipTransform
+setTimelineExtra
+setTrackFlag
+shadow
+shadows
+shape
+shape-
+shape-outline
+sharpen
+sheet
+similarity
+size
+sleep tired
+slide
+slider-value
+smart
+smartBrush
+smartEraser
+smile hearts love
+snow cold
+softLight
+soften
+softness
+software under the GNU Affero General Public License, version 3 or later.
+soundfx
+sounds
+span
+sparkle shine
+sparkles magic
+sparkling heart
+speech
+speech bubble talk
+speed
+speedCurve
+spill
+spin
+spiral swirl
+split
+spot
+square
+squiggle wave line
+stabilize
+stabilize-
+star
+star struck wow
+stars
+start
+sticker
+sticker-${s.key}.png
+stickers
+strawberry
+strength
+stroke
+strokeColor
+strokeWidth
+style
+sun sunny
+sunflower
+sunrise
+superres
+sushi
+sweat smile
+swirl
+swoosh motion lines speed
+s|$path|$fromUs|$toUs|$count|$height
+taco
+tag
+target goal
+temperature
+template
+text
+text-curve
+text-glow-range
+text-glow-strength
+text-leading
+text-opacity
+text-plate-height
+text-plate-opacity
+text-plate-radius
+text-plate-width
+text-shadow
+text-shadow-angle
+text-shadow-blur
+text-shadow-distance
+text-shadow-opacity
+text-size
+text-stroke
+text-tracking
+text-typing
+text/plain
+text/vtt
+texteffects
+texttemplate
+texttoaudio
+thinking hmm
+thought
+thumbs
+thumbs down no
+thumbs up like yes
+tick check yes
+times
+tint
+tiny
+title
+today
+tomain
+tool
+tooverlay
+top
+touched tears
+trackId
+tracking
+train
+transcript
+transform
+transition
+transitionIn
+triangle
+trippy
+trophy win
+tt
+tts
+two hearts
+underline
+underline swoosh highlight
+unicorn
+unlink
+unlinked
+unpack
+unused
+updateClip
+uri
+user.
+value
+vertical
+vibes
+video
+video/mp4
+videoEffects
+videoeffects
+vignette
+voice
+voiceover
+voiceover.m4a
+volume
+warning
+watermelon
+wave hello bye
+wave sea
+wheels
+whip
+whites
+width
+wink tongue silly
+wipe
+word-art
+wordart
+work
+wt
+w|$path|$fromUs|$toUs|$buckets
+yellow
+yellow heart
+yyyyMMdd_HHmmss
+zany crazy
+zigzag
+zoom
+} to the Trash? They're kept there for 30 days.

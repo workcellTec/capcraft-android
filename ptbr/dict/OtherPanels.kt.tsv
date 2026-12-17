@@ -8,7 +8,6 @@ Favorites	Favoritos
 Press and hold one to keep it here	Toque e segure uma para guardar aqui
 Added to favorites	Adicionada aos favoritos
 Removed from favorites	Removida dos favoritos
-Duration	Duração
 Applied to all	Aplicado a todos
 Apply to all	Aplicar a todos
 Tap the preview to pick a colour	Toque na prévia para escolher uma cor
@@ -18,3 +17,10 @@ Voice changer	Mudar voz
 Tap to record	Toque para gravar
 Type what you will say; it scrolls over the picture while you record.	Digite o que vai falar; o texto rola sobre a imagem enquanto você grava.
 None	Nenhum
+Animations	Animações
+Cancel	Cancelar
+Record	Gravar
+Done	Concluído
+Recording ${clock(vm.playhead - startedAt)} · tap to stop	Gravando ${clock(vm.playhead - startedAt)} · toque para parar
+=title = if (loopTab) "Speed" else "Duration")	title = if (loopTab) "Velocidade" else "Duração")
+=listOf("Color", "Image", "Blur").getOrElse(tab) { "Background" }	listOf("Cor", "Imagem", "Desfoque").getOrElse(tab) { "Fundo" }

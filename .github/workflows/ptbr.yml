@@ -53,7 +53,9 @@ jobs:
 
       - name: Aplicar tradução
         if: steps.v.outputs.skip != 'true'
-        run: python3 ptbr/apply.py upstream
+        run: |
+          python3 ptbr/verificar.py upstream
+          python3 ptbr/apply.py upstream
 
       - uses: actions/setup-java@v6
         if: steps.v.outputs.skip != 'true'
