@@ -10,7 +10,7 @@ here = pathlib.Path(__file__).parent
 android = pathlib.Path(sys.argv[1]) / 'src/crates/capcraft-android/android'
 src = android / 'app/src/main/java'
 # linhas em que o texto é identificador da lógica, nunca texto de tela
-SKIP = re.compile(r'setOf\(|\.category\b|^\s*(import|package|//|\*|/\*)')
+SKIP = re.compile(r'\bin setOf\(|\.category\b|^\s*(import|package|//|\*|/\*)')
 errors, total = [], 0
 
 for tsv in sorted((here / 'dict').glob('*.tsv')):
