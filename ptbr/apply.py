@@ -41,6 +41,21 @@ destino = src / 'io/github/artcraftandroid/capcraft/ui/editor/panels'
 for extra in (here / 'extra').glob('*.kt'):
     (destino / extra.name).write_text(extra.read_text(encoding='utf-8'), encoding='utf-8')
 
+# nomes dos efeitos e rótulos dos ajustes (os ids não mudam)
+sys.dont_write_bytecode = True
+sys.path.append(str(here))
+from efeitos import NOMES, ROTULOS
+for toml in sorted((android.parents[1] / 'concat-effects/packages').glob('*/*.toml')):
+    def troca(m):
+        chave, valor = m.group(1), m.group(2)
+        mapa = NOMES if chave == 'name' else ROTULOS
+        # nomes em minúscula são casos de teste, não aparecem na tela
+        if valor[:1].isupper() and valor not in mapa:
+            errors.append(f'{toml.parent.name}: sem tradução: {valor}')
+        return f'{chave} = "{mapa.get(valor, valor)}"'
+    texto = re.sub(r'^(name|label)\s*=\s*"([^"]*)"', troca, toml.read_text(encoding='utf-8'), flags=re.M)
+    toml.write_text(texto, encoding='utf-8')
+
 # identificador próprio, para instalar ao lado do app original
 gradle = android / 'app/build.gradle.kts'
 code = gradle.read_text(encoding='utf-8')
