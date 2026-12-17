@@ -36,6 +36,11 @@ for tsv in sorted((here / 'dict').glob('*.tsv')):
         total += hits
     files[0].write_text('\n'.join(lines), encoding='utf-8')
 
+# arquivos novos, só nossos
+destino = src / 'io/github/artcraftandroid/capcraft/ui/editor/panels'
+for extra in (here / 'extra').glob('*.kt'):
+    (destino / extra.name).write_text(extra.read_text(encoding='utf-8'), encoding='utf-8')
+
 # identificador próprio, para instalar ao lado do app original
 gradle = android / 'app/build.gradle.kts'
 code = gradle.read_text(encoding='utf-8')

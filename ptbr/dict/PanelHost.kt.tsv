@@ -1,0 +1,52 @@
+Add	Adicionar
+Edit	Editar
+Overlay	Sobreposição
+Curve	Curva
+Basic	Básico
+Splice	Unir
+Speed	Velocidade
+Opacity	Opacidade
+Reduce noise	Reduzir ruído
+Fade	Esmaecer
+Done	Concluído
+All	Todos
+Soft	Suave
+Light	Leve
+None	Nenhum
+Custom	Personalizado
+Fade in	Surgir
+Slide	Deslizar
+Spin	Girar
+Fade out	Sumir
+Favorites	Favoritos
+Press and hold one to keep it here	Toque e segure um item para guardar aqui
+Added to favorites	Adicionado aos favoritos
+Removed from favorites	Removido dos favoritos
+Applied to all	Aplicado a todos
+Apply to all	Aplicar a todos
+Montage	Montagem
+Hero	Destaque
+Bullet	Câmera lenta no meio
+Jump cut	Corte seco
+Flash in	Aceleração na entrada
+Flash out	Aceleração na saída
+Change audio pitch	Mudar o tom do áudio
+Duration:  %.1fs	Duração:  %.1fs
+Filter	Filtro
+Darken	Escurecer
+Lighten	Clarear
+Hard	Luz dura
+Burn	Queimar
+Color burn	Queimar cor
+Dodge	Subexpor
+Difference	Diferença
+Exclusion	Exclusão
+Loudness adjustment	Nivelar volume
+Brings the other clips' sound to this clip's loudness.	Deixa o som dos outros clipes no mesmo volume deste.
+Takes the hum and hiss out from behind the sound.	Remove zumbidos e chiados de fundo.
+Ratio	Proporção
+Dissolve	Dissolver
+Wipe	Varredura
+Transitions	Transições
+Search transitions	Buscar transições
+=                    label,	                    categoria(label),

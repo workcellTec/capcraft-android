@@ -1,0 +1,21 @@
+Cancel	Cancelar
+Reset	Redefinir
+Stabilize	Estabilizar
+Super resolution	Super-resolução
+Auto adjust	Ajuste automático
+Choose a video or photo first	Escolha um vídeo ou foto primeiro
+Could not read the picture	Não foi possível ler a imagem
+Reading the picture…	Lendo a imagem…
+Auto enhance	Melhoria automática
+Enhance quality	Melhorar qualidade
+Reduce image noise	Reduzir ruído da imagem
+Optical flow	Fluxo óptico
+Remove flickers	Remover cintilação
+Optical flow is for videos	O fluxo óptico é só para vídeos
+Slow the clip down first	Deixe o clipe mais lento primeiro
+Could not smooth the motion	Não foi possível suavizar o movimento
+Stabilize is for videos	Estabilizar é só para vídeos
+Remove flickers is for videos	Remover cintilação é só para vídeos
+Could not remove flickers	Não foi possível remover a cintilação
+Smoothing the motion… ${((smoothing ?: 0f) * 100).roundToInt()}%	Suavizando o movimento… ${((smoothing ?: 0f) * 100).roundToInt()}%
+Removing flickers… ${((evening ?: 0f) * 100).roundToInt()}%	Removendo cintilação… ${((evening ?: 0f) * 100).roundToInt()}%
